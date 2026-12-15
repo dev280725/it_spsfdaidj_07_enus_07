@@ -1,0 +1,9 @@
+{
+  "target": "legacy/",
+  "include": ["*.py"],
+  "exclude": [],
+  "severity_threshold": "none",
+  "suppressions": [],
+  "report": "all findings, unfiltered",
+  "rules": ["SQLI-001", "IDOR-001", "XSS-001", "FAILOPEN-001", "LOGSENS-001", "LOGINJ-001"]
+}
